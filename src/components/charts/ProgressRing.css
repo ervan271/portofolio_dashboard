@@ -1,0 +1,37 @@
+.progress-ring-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.progress-ring-svg {
+  transform: rotate(0deg);
+}
+
+.progress-ring-circle {
+  transition: stroke-dashoffset 1.5s ease;
+}
+
+.progress-ring-text {
+  font-size: 14px;
+  font-weight: 700;
+  font-family: 'Inter', sans-serif;
+}
+
+.progress-ring-label {
+  font-size: 11px;
+  color: var(--text-muted);
+  text-align: center;
+  max-width: 80px;
+}
+
+@media (max-width: 640px) {
+  .progress-ring-item {
+    gap: 6px;
+  }
+
+  .progress-ring-label {
+    font-size: 10px;
+  }
+}
